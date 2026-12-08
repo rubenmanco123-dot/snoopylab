@@ -429,7 +429,7 @@ function App() {
                   <div className="panel-heading"><div><h2>Voluntarios esta semana</h2><p>Horarios del equipo</p></div><button className="text-button" onClick={() => setActiveTab('volunteers')}>Ver equipo <Icon name="arrow" size={15} /></button></div>
                   <div className="week-strip">{weekdays.map((day, index) => <button type="button" key={day} onClick={() => setSelectedDay(day)} className={`week-day ${selectedDay === day ? 'today' : ''}`}><span>{day}</span><strong>{[7, 8, 9, 10, 11, 12][index]}</strong></button>)}</div>
                   <div className="volunteer-schedule-list">
-                    {data.volunteers.filter((volunteer) => volunteer.schedule?.some((shift) => shift.day === selectedDay)).slice(0, 3).map((volunteer) => {
+                    {data.volunteers.filter((volunteer) => volunteer.schedule?.some((shift) => shift.day === selectedDay)).map((volunteer) => {
                       const shift = volunteer.schedule.find((item) => item.day === selectedDay)
                       return <div key={volunteer.id} className="schedule-person"><div className={`avatar avatar-${volunteer.color}`}>{volunteer.name.split(' ').map((part) => part[0]).slice(0, 2).join('')}</div><div className="schedule-person-copy"><strong>{volunteer.name}</strong><span>{volunteer.area}</span></div><span className="schedule-hours"><Icon name="clock" size={14} /> {shift.start}–{shift.end}</span></div>
                     })}

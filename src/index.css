@@ -300,6 +300,59 @@ tbody tr:last-child td { border-bottom: 0; }
 .modal-actions { border-top: 1px solid #f0eff4; display: flex; gap: 9px; justify-content: flex-end; margin-top: 7px; padding-top: 16px; }
 .modal-actions .primary-button { min-height: 36px; }
 
+@media (min-width: 851px) {
+  .nav-item { font-size: 14px; }
+  .breadcrumb, .today-label { font-size: 12px; }
+  .sync-indicator, .sync-retry { font-size: 11px; }
+  .eyebrow { font-size: 10px; }
+  h1 { font-size: 28px; }
+  .page-subtitle { font-size: 14px; }
+  .primary-button, .secondary-button { font-size: 13px; }
+  .stat-trend { font-size: 11px; }
+  .stat-card > p { font-size: 12px; }
+  .stat-foot { font-size: 11px; }
+  .panel-heading h2 { font-size: 15px; }
+  .panel-heading p { font-size: 12px; }
+  .select-button, .text-button { font-size: 12px; }
+  .chart-caption { font-size: 11px; }
+  .chart-y-labels, .chart-x-labels { font-size: 10px; }
+  .task-preview-copy strong, .task-title-area strong { font-size: 12px; }
+  .task-preview-copy span, .task-title-area span { font-size: 11px; }
+  .priority-label, .priority-badge, .status-badge, .type-pill { font-size: 11px; }
+  .add-task-link { font-size: 12px; }
+  .week-day { font-size: 11px; }
+  .week-day strong { font-size: 12px; height: 28px; width: 28px; }
+  .schedule-person { gap: 11px; min-height: 46px; }
+  .schedule-person .avatar { font-size: 9px; height: 32px; width: 32px; }
+  .schedule-person-copy strong, .roster-person-copy strong { font-size: 12px; }
+  .schedule-person-copy span, .roster-person-copy span { font-size: 11px; }
+  .schedule-hours, .roster-time { font-size: 11px; }
+  .empty-small, .empty-roster { font-size: 12px; }
+  .course-date span { font-size: 10px; }
+  .course-info strong { font-size: 12px; }
+  .course-info span, .student-count { font-size: 11px; }
+  .section-chip { font-size: 11px; }
+  .schedule-banner strong { font-size: 12px; }
+  .schedule-banner p { font-size: 11px; }
+  .banner-days span, .day-pills span, .schedule-pills span { font-size: 10px; }
+  .attendance-days button { font-size: 12px; }
+  .roster-heading strong { font-size: 12px; }
+  .roster-heading > span { font-size: 11px; }
+  .area-pill { font-size: 10px; }
+  th { font-size: 10px; }
+  td { font-size: 12px; }
+  .table-person strong, .transaction-title strong { font-size: 12px; }
+  .course-status, .course-kicker { font-size: 10px; }
+  .course-card-body h3 { font-size: 14px; }
+  .instructor-line { font-size: 11px; }
+  .course-card-footer { font-size: 10px; }
+  .filter-tabs button { font-size: 11px; }
+  .finance-label { font-size: 12px; }
+  .finance-card > p { font-size: 11px; }
+  .empty-state p { font-size: 12px; }
+  .qr-card h2 { font-size: 15px; }
+}
+
 @media (min-width: 1500px) {
   .content-wrap { padding-left: 52px; padding-right: 52px; }
   .stats-grid { gap: 18px; }
