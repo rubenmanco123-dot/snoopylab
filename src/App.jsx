@@ -343,7 +343,7 @@ function App() {
           </div>
           <div className="profile">
             <div className="avatar avatar-lilac">ER</div>
-            <div className="profile-copy"><strong>Elena Ríos</strong><span>Administradora</span></div>
+            <div className="profile-copy"><strong>Cristina Estrada Palacios</strong><span>Bolsista</span></div>
             <button className="icon-button profile-more" aria-label="Más opciones"><Icon name="more" size={18} /></button>
           </div>
         </div>
