@@ -300,7 +300,7 @@ tbody tr:last-child td { border-bottom: 0; }
 .modal-actions { border-top: 1px solid #f0eff4; display: flex; gap: 9px; justify-content: flex-end; margin-top: 7px; padding-top: 16px; }
 .modal-actions .primary-button { min-height: 36px; }
 
-@media (min-width: 851px) {
+@media (min-width: 1024px) {
   .nav-item { font-size: 14px; }
   .breadcrumb, .today-label { font-size: 12px; }
   .sync-indicator, .sync-retry { font-size: 11px; }
@@ -324,9 +324,11 @@ tbody tr:last-child td { border-bottom: 0; }
   .week-day strong { font-size: 12px; height: 28px; width: 28px; }
   .schedule-person { gap: 11px; min-height: 46px; }
   .schedule-person .avatar { font-size: 9px; height: 32px; width: 32px; }
+  .schedule-person-copy { min-width: 0; }
   .schedule-person-copy strong, .roster-person-copy strong { font-size: 12px; }
   .schedule-person-copy span, .roster-person-copy span { font-size: 11px; }
-  .schedule-hours, .roster-time { font-size: 11px; }
+  .schedule-hours, .roster-time { font-size: 11px; white-space: nowrap; }
+  .schedule-hours { flex: 0 0 auto; }
   .empty-small, .empty-roster { font-size: 12px; }
   .course-date span { font-size: 10px; }
   .course-info strong { font-size: 12px; }
